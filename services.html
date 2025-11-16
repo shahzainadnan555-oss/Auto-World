@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Our Services - Auto World</title>
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        menu {
+            list-style: none;
+            background: #002244;
+            margin: 0;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        menu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        menu ul li {
+            display: inline-block;
+            position: relative;
+            margin: 0 15px;
+        }
+
+        menu ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 10px 15px;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        menu ul li a:hover {
+            color: #ffcc00;
+            border-bottom: 2px solid #ffcc00;
+        }
+
+        /* Dropdown styles */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #003366;
+            min-width: 160px;
+            border-radius: 4px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            top: 100%;
+            left: 0;
+            text-align: left;
+        }
+
+        .dropdown-content a {
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            transition: background 0.3s;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #005599;
+        }
+
+        /* Show dropdown on hover */
+        menu ul li:hover .dropdown-content {
+            display: block;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 2.5rem auto;
+            padding: 2rem;
+            background: #fffdf5;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2rem;
+            color: #002244;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #004080;
+            margin-bottom: 2rem;
+        }
+
+        ul.services-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul.services-list li {
+            background: #e6f0ff;
+            margin-bottom: 12px;
+            padding: 14px 18px;
+            border-left: 5px solid #002244;
+            border-radius: 6px;
+            transition: background-color 0.3s ease, transform 0.2s;
+            cursor: pointer;
+        }
+
+        ul.services-list li:hover {
+            background-color: #d6e6ff;
+            transform: translateX(5px);
+        }
+
+        ul.services-list li::before {
+            content: "✔️ ";
+            margin-right: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            background-color: #002244;
+            color: #ccc;
+            font-size: 0.95rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 600px) {
+            menu ul li {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .dropdown-content {
+                position: static;
+                box-shadow: none;
+                background-color: #002244;
+            }
+
+            ul.services-list li {
+                font-size: 1rem;
+            }
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+		
+		.logo {
+	   text-align: left;
+	   width: 100px:
+	   height: auto;
+	}
+	
+	 .logo img {
+    border: 15px solid gray;
+    border-radius: 10px;
+    width: 100px;
+    height: auto;
+	padding: 3px;
+	background-color: white;
+   }
+	
+    </style>
+</head>
+<body>
+
+    <menu>
+	
+	   <div class="logo">
+	<a href="services.html"><img src="Car17.png" alt="Website Logo"></a>
+	</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+
+     
+            <li>
+                <a href="services.html">Services</a>
+                <div class="dropdown-content">
+                    <a href="#maintenance">Maintenance</a>
+                    <a href="#diagnostics">Diagnostics</a>
+                    <a href="#brakes">Brake Services</a>
+                    <a href="#tires">Tire Services</a>
+                    <a href="#ac">AC Repair</a>
+                </div>
+            </li>
+
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="best selling products.html">Best Selling Products</a></li>
+        </ul>
+    </menu>
+
+<main>
+        <h1>Our Services</h1>
+        <p>Welcome to <strong>Auto World</strong>! We offer expert automotive care tailored to your vehicle’s needs.</p>
+
+        <ul class="services-list">
+            <li id="maintenance">Routine Car Maintenance</li>
+            <li id="diagnostics">Engine Diagnostics & Repair</li>
+            <li>Oil Changes & Fluid Checks</li>
+            <li id="brakes">Brake Services & Replacements</li>
+            <li id="tires">Tire Balancing, Rotation & Alignment</li>
+            <li>Battery Testing & Installation</li>
+            <li>Car Wash & Full Detailing</li>
+            <li id="ac">Air Conditioning & Heating Repair</li>
+        </ul>
+
+        <p>Our certified technicians are committed to keeping your vehicle safe and road-ready.</p>
+
+</main>
+    <footer>
+        &copy; 2025 Auto World. All rights reserved.
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Auto World - Home</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: aliceblue;
+      color: darkgray;
+    }
+
+    nav {
+      background-color: navy;
+      padding: 16px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: gold;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: darkblue;
+      min-width: 160px;
+      border-radius: 4px;
+      border: 1px solid #00008B;
+      z-index: 1;
+      text-align: left;
+    }
+
+    .dropdown-content a {
+      display: block;
+      color: white;
+      padding: 12px 16px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .dropdown-content a:hover {
+      background-color: steelblue;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    header {
+      text-align: center;
+      padding: 48px 16px;
+      background: linear-gradient(#000080, #000080),
+                  url('car-hero.jpg') no-repeat center center/cover;
+      color: white;
+      background-blend-mode: overlay;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    header p {
+      font-size: 21px;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 32px 16px;
+    }
+
+    section {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid lightgray;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px #ccc;
+      padding: 16px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      transition: none !important;
+      transform: none !important;
+    }
+
+    section:hover {
+      transform: none !important;
+      box-shadow: 0 4px 12px #ccc !important;
+    }
+
+    section h2 {
+      font-size: 29px;
+      color: royalblue;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    section p {
+      text-align: center;
+      font-size: 17px;
+      margin-bottom: 16px;
+      color: darkgray;
+    }
+
+    section img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 2px solid dimgray;
+      margin-bottom: 16px;
+      transition: none !important;
+      transform: none !important;
+    }
+
+    section img:hover {
+      transform: none !important;
+      transition: none !important;
+    }
+
+    section ul {
+      padding-left: 20px;
+      color: navy;
+      margin-bottom: 16px;
+    }
+
+    section a {
+      display: block;
+      margin: 10px auto;
+      padding: 8px 16px;
+      background: gray;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    section a:hover {
+      background: gray;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 16px;
+      background-color: navy;
+      color: lightgray;
+      font-size: 16px;
+      border-top: 1px solid lightgray;
+    }
+
+    (max-width: 768px) {
+      nav a,
+      .dropdown {
+        display: block;
+        margin: 10px 0;
+      }
+
+      .dropdown-content {
+        position: static;
+        background-color: navy;
+        box-shadow: none;
+      }
+    }
+
+    .logo {
+      text-align: left;
+    }
+
+    .logo img {
+      border: 15px solid gray;
+      border-radius: 10px;
+      width: 100px;
+      height: auto;
+      padding: 3px;
+      background-color: white;
+    }
+
+    .buy-btn {
+      display: block;
+      margin: 10px auto;
+      padding: 8px 16px;
+      background: gray;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .buy-btn:hover {
+      background: gray;
+    }
+	
+	h2 {
+      color: green;
+	}
+
+    .feedback-form {
+      width: 90%;
+      max-width: 600px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px #bbb;
+    }
+
+    .feedback-form label {
+      display: block;
+      margin-bottom: 6px;
+      color: navy;
+      font-weight: 600;
+    }
+
+    .feedback-form input,
+    .feedback-form textarea,
+    .feedback-form select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .feedback-form button {
+      width: 100%;
+      padding: 10px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .feedback-form button:hover {
+      background: dimgray;
+    }
+
+  </style>
+</head>
+<body>                   
+
+  <nav>
+    <div class="logo">
+      <a href="index.html"><img src="Car17.png" alt="Website Logo"></a>
+    </div>
+
+    <div class="dropdown">
+      <a href="index.html">Home</a>
+      <div class="dropdown-content">
+        <a href="suvs.html">SUVs</a> 
+        <a href="#sedans">Sedans</a>
+        <a href="#sports">Sports</a>
+        <a href="#electric">Electric Cars</a>
+        <a href="#trucks">Trucks</a>
+      </div>
+    </div>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="best selling products.html">Best Selling Products</a> 
+  </nav>
+	
+  <header>
+    <h1>Welcome to Auto World</h1>
+    <p>Discover cars that match your lifestyle — from sedans to sports cars, we've got it all.</p>
+  </header>
+  
+  <div style="background-color:navy; color:yellow; padding:10px; text-align:center; font-size:30px;">
+    Sale is live! Where fun Begins
+  </div>
+
+  <marquee style="background: gray; color: yellow; font-size: 20px;">
+    <h1>Big Sale - Up to 20% off</h1>
+  </marquee>
+
+  <section id="sedans">
+    <h2>Sedans</h2>
+    <p>Sleek and efficient cars for city driving and comfort.</p>
+    <img src="Sedan.JPEG" alt="BMW M5 Sedan">
+    <a href="https://wa.me/923348957141?text=Hello!%20I%20want%20to%20buy%20this%20Car." target="_blank">
+      <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+    </a>
+    <ul>
+      <li>Model: BMW M5</li>
+      <li>High-performance version of the BMW 5 Series sedan</li>
+    </ul>
+    <a href="https://www.toyota.com/camry/" target="_blank">Visit Sedans</a>
+  </section>
+
+  <section id="suvs">
+    <h2>SUVs</h2>
+    <p>Spacious and powerful, perfect for family and adventure.</p>
+    <img src="SUV.jpeg" alt="Hyundai Santa Fe">
+    <a href="https://wa.me/923348957141?text=Hello!%20I%20want%20to%20buy%20this%20Car." target="_blank">
+      <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+    </a>
+    <ul>
+      <li>Model: Hyundai Santa Fe</li>
+      <li>Mid-size SUV known for advanced features and comfort</li>
+    </ul>
+    <img src="car3.jpg" alt="Toyota Fortuner Legender">
+    <a href="https://wa.me/923348957141?text=Hello!%20I%20want%20to%20buy%20this%20Car." target="_blank">
+      <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+    </a>
+    <ul>
+      <li>Model: Toyota Fortuner Legender</li>
+      <li>Rugged yet luxurious — diesel engine and LED headlights</li>
+      <li>Estimated Price: $45,000 - $60,000</li>
+    </ul>
+    <img src="car4.jpg" alt="Lamborghini Urus Custom">
+    <a href="https://wa.me/923348957141?text=Hello!%20I%20want%20to%20buy%20this%20Car." target="_blank">
+      <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+    </a>
+    <ul>
+      <li>Model: Lamborghini Urus (Custom)</li>
+      <li>Exotic SUV with performance tuning and aggressive styling</li>
+      <li>Estimated Price: $220,000 - $300,000+</li>
+    </ul>
+    <a href="https://www.ford.com/suvs/escape/" target="_blank">Visit SUVs</a>
+  </section>
+
+  <section id="sports">
+    <h2>Sports Cars</h2>
+    <p>Fast and stylish cars for the thrill-seekers.</p>
+    <img src="Sports Car.jpg" alt="Mercedes-Benz AMG">
+    <a href="https://wa.me/923348957141?text=Hello!%20I%20want%20to%20buy%20this%20Car." target="_blank">
+      <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+    </a>
+    <ul>
+      <li>Brand: Mercedes-Benz AMG</li>
+      <li>Possible models: AMG C63 S, E63 S, GT variants</li>
+      <li>Price Range: $75,000 – $180,000+</li>
+    </ul>
+    <a href="https://www.chevrolet.com/performance/corvette" target="_blank">Visit Sports Cars</a>
+  </section>
+
+  <section id="electric">
+    <h2>Electric Cars</h2>
+    <p>Eco-friendly and futuristic vehicles with zero emissions.</p>
+    <img src="Electric car.jpg" alt="Tesla Model S">
+    <a href="https://wa.me/923348957141?text=Hello!%20I%20want%20to%20buy%20this%20Car." target="_blank">
+      <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+    </a>
+    <ul>
+      <li>Model: Tesla Model S (Long Range / Plaid)</li>
+      <li>Range: ~405 miles</li>
+      <li>Base Price: $74,990+</li>
+    </ul>
+    <a href="https://www.tesla.com/models" target="_blank">Visit Electric Cars</a>
+  </section>
+
+  <section id="trucks">
+    <h2>Trucks</h2>
+    <p>Strong and reliable machines built for tough jobs.</p>
+    <img src="Truck.jpg" alt="Freightliner Cascadia">
+    <a href="https://wa.me/923348957141?text=Hello!%20I%20want%20to%20buy%20this%20Car." target="_blank">
+      <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+    </a>
+    <ul>
+      <li>Model: Likely Freightliner Cascadia</li>
+      <li>Heavy-duty long-haul truck</li>
+      <li>Estimated Price: $160,000 – $230,000</li>
+    </ul>
+    <a href="https://www.ramtrucks.com/ram-1500.html" target="_blank">Visit Trucks</a>
+  </section>
+  
+  <h2>Customer Feedback</h2>
+<p><strong>Thank you for visiting our Website!</strong></p>
+
+<form action="Shahzainadnan555@gmail.com" 
+      method="POST" 
+      enctype="text/plain">
+
+<div class="feedback-form">
+    <label for="name">Full Name:</label>
+    <input type="text" name="name" placeholder="Enter your name" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" name="email" placeholder="Enter your email" required>
+
+    <label for="rating">Rate your experience:</label>
+    <select name="rating" required>
+      <option value="">Select</option>
+      <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+      <option value="4">⭐⭐⭐⭐ Good</option>
+      <option value="3">⭐⭐⭐ Average</option>
+      <option value="2">⭐⭐ Poor</option>
+      <option value="1">⭐ Very Poor</option>
+    </select>
+
+    <label for="message">Your Feedback:</label>
+    <textarea  name="message" rows="5" placeholder="Write your feedback here..." required></textarea>
+
+    <button type="submit">Submit Feedback</button>
+</div>
+</form>
+ 
+ <footer>
+    &copy; 2025 Auto World. All rights reserved. | Designed with 🚗 by Auto World Team
+  </footer>
+
+</body>
+</html>

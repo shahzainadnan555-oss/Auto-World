@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auto World - Best Selling Products</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f0f8ff;
+      color: #333;
+      animation: fadeIn 0.6s ease-in;
+    }
+
+    nav {
+      background-color: #002244;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      transition: color 0.3s ease, border-bottom 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+      border-bottom: 2px solid #ffcc00;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #e6f2ff;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      color: #002244;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+
+    main {
+      padding: 1rem;
+    }
+
+    .car-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      margin: 2rem auto;
+      padding: 1.5rem;
+      max-width: 720px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .car-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .car-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 2px solid #002244;
+      margin-bottom: 1.2rem;
+      transition: transform 0.4s ease;
+    }
+
+    .car-card img:hover {
+      transform: scale(1.03);
+    }
+
+    .car-card h2 {
+      color: #002244;
+      font-size: 1.7rem;
+      margin-bottom: 0.7rem;
+      text-align: center;
+    }
+
+    .car-card ul {
+      padding-left: 20px;
+      font-size: 1.05rem;
+      color: #003366;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #666;
+      font-size: 0.9rem;
+      border-top: 1px solid #ccc;
+      margin-top: 3rem;
+      background-color: #002244;
+      color: #ccc;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .car-card h2 {
+        font-size: 1.4rem;
+      }
+
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+
+      .car-card {
+        margin: 1rem 0.5rem;
+      }
+    }
+	
+	.logo {
+	   text-align: left;
+	   width: 100px:
+	   height: auto;
+	}
+	
+	 .logo img {
+    border: 15px solid gray;
+    border-radius: 10px;
+    width: 100px;
+    height: auto;
+	padding: 3px;
+	background-color: white;
+   }
+   
+   .buy-btn {
+      display: block;
+      margin: 10px auto;
+      padding: 8px 16px;
+      background: gray;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .buy-btn:hover {
+      background: gray;
+    }
+	
+  </style>
+</head>
+<body>
+
+  <nav>
+  
+   <div class="logo">
+	<a href="Best selling products.html"><img src="Car17.png" alt="Website Logo"></a>
+	</div>
+  
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="best-selling-products.html">Best Selling Products</a>
+  </nav>
+
+  <header>
+    <h1>Best Selling Cars</h1>
+    <p>Top picks that dominate the roads and customer satisfaction globally.</p>
+  </header>
+
+<main>
+
+    <div class="car-card">
+      <img src="car13.jpg" alt="Toyota Corolla Altis">
+	  <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+      <h2>Toyota Corolla Altis</h2>
+      <ul>
+        <li>World's best-selling sedan</li>
+        <li>Known for reliability, efficiency, and affordability</li>
+        <li>Ideal for city and long-distance driving</li>
+        <li>Available in hybrid and petrol variants</li>
+      </ul>
+    </div>
+
+    <div class="car-card">
+      <img src="Car17.jpg" alt="Tesla Model 3">
+	  <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+      <h2>Tesla Model 3</h2>
+      <ul>
+        <li>Best-selling electric vehicle globally</li>
+        <li>Autopilot and full self-driving options</li>
+        <li>Range: Up to 358 miles (Long Range)</li>
+        <li>0-60 mph in as low as 3.1 seconds</li>
+      </ul>
+    </div>
+
+    <div class="car-card">
+      <img src="Car15.jpg" alt="Ford F-150">
+	  <button class="buy-btn" onclick="location.href='order.html'">Buy Now</button>
+      <h2>Ford F-150 (F-Series)</h2>
+      <ul>
+        <li>America’s best-selling truck for over 40 years</li>
+        <li>Powerful towing and payload capacity</li>
+        <li>Modern tech and rugged build</li>
+        <li>Perfect for work, utility, and daily use</li>
+      </ul>
+    </div>
+</main>
+
+  <footer>
+    &copy; 2025 Auto World. All rights reserved.
+  </footer>
+
+</body>
+</html>
